@@ -1,0 +1,11 @@
+CourseCode,CourseName,Credits,Type,FacultyName
+CS101,Intro to CS,3,Theory,Dr. Alice Smith
+CS102,Data Structures,4,Lab,Pro. Bob Jones
+MATH101,Calculus,3,Theory,Dr. Carol White
+PHYS101,Physics I,3,Theory,Dr. David Brown
+CS103,Algorithms,3,Theory,Ms. Eve Green
+MATH102,Linear Algebra,3,Theory,Mr. Frank Black
+PHYS102,Physics Lab,2,Lab,Dr. Grace Hall
+CS104,Web Development,4,Lab,Ms. Heidi Blue
+CS105,Database Systems,3,Theory,Dr. Alice Smith
+MATH201,Discrete Math,3,Theory,Mr. Frank Black

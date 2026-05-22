@@ -1,0 +1,11 @@
+Room Number,Capacity,Type,Building
+AC-201,60,Theory,Academic Block
+AC-202,60,Theory,Academic Block
+AC-203,60,Theory,Academic Block
+IT-LAB-1,30,Lab,IT Block
+IT-LAB-2,30,Lab,IT Block
+CS-LAB-1,40,Lab,CS Block
+LH-101,120,Theory,Main Hall
+AC-301,60,Theory,Academic Block
+AC-302,60,Theory,Academic Block
+IT-LAB-3,30,Lab,IT Block

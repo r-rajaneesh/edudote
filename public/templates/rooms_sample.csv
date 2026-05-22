@@ -1,0 +1,7 @@
+RoomNumber,RoomType,Capacity,Equipment,IsAvailable
+101,Classroom,60,Projector,true
+102,Classroom,60,Whiteboard,true
+201,Lab,30,Computers,true
+202,Lab,30,Computers,true
+301,Classroom,100,Projector,true
+302,Auditorium,200,Audio System,true
