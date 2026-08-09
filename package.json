@@ -23,7 +23,7 @@
     "ollama": "^0.6.3",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router-dom": "^7.1.0",
+    "react-router-dom": "^7.18.2",
     "tailwind-merge": "^2.3.0"
   },
   "devDependencies": {
